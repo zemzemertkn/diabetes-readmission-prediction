@@ -1,0 +1,157 @@
+﻿kırılım,grup,n,değişken,ölçü,değer,kategori_n
+Karışıklık,FN,1164,Önceki yatış (adet),ortalama,0.238832,
+Karışıklık,FN,1164,Önceki yatış (adet),medyan,0.000000,
+Karışıklık,FN,1164,Önceki yatış (adet),en az bir (%),22.336770,
+Karışıklık,FN,1164,Önceki acil ziyaret (adet),ortalama,0.112543,
+Karışıklık,FN,1164,Önceki acil ziyaret (adet),medyan,0.000000,
+Karışıklık,FN,1164,Önceki acil ziyaret (adet),en az bir (%),8.848797,
+Karışıklık,FN,1164,Yatış süresi (gün),ortalama,4.580756,
+Karışıklık,FN,1164,Yatış süresi (gün),medyan,4.000000,
+Karışıklık,FN,1164,İlaç (adet),ortalama,15.975086,
+Karışıklık,FN,1164,İlaç (adet),medyan,15.000000,
+Karışıklık,FN,1164,Yaş grubu,[0-10) (%),0.000000,0.000000
+Karışıklık,FN,1164,Yaş grubu,[10-20) (%),0.429553,5.000000
+Karışıklık,FN,1164,Yaş grubu,[20-30) (%),1.116838,13.000000
+Karışıklık,FN,1164,Yaş grubu,[30-40) (%),4.209622,49.000000
+Karışıklık,FN,1164,Yaş grubu,[40-50) (%),9.192440,107.000000
+Karışıklık,FN,1164,Yaş grubu,[50-60) (%),13.058419,152.000000
+Karışıklık,FN,1164,Yaş grubu,[60-70) (%),22.422680,261.000000
+Karışıklık,FN,1164,Yaş grubu,[70-80) (%),26.975945,314.000000
+Karışıklık,FN,1164,Yaş grubu,[80-90) (%),20.103093,234.000000
+Karışıklık,FN,1164,Yaş grubu,[90-100) (%),2.491409,29.000000
+Karışıklık,FN,1164,HbA1c sonuç kategorisi,>7 (%),4.295533,50.000000
+Karışıklık,FN,1164,HbA1c sonuç kategorisi,>8 (%),8.762887,102.000000
+Karışıklık,FN,1164,HbA1c sonuç kategorisi,None (%),80.756014,940.000000
+Karışıklık,FN,1164,HbA1c sonuç kategorisi,Norm (%),6.185567,72.000000
+Karışıklık,FN,1164,İlaç değişimi,Ch (%),47.594502,554.000000
+Karışıklık,FN,1164,İlaç değişimi,No (%),52.405498,610.000000
+Karışıklık,FP,3852,Önceki yatış (adet),ortalama,1.887850,
+Karışıklık,FP,3852,Önceki yatış (adet),medyan,2.000000,
+Karışıklık,FP,3852,Önceki yatış (adet),en az bir (%),80.763240,
+Karışıklık,FP,3852,Önceki acil ziyaret (adet),ortalama,0.491173,
+Karışıklık,FP,3852,Önceki acil ziyaret (adet),medyan,0.000000,
+Karışıklık,FP,3852,Önceki acil ziyaret (adet),en az bir (%),23.676012,
+Karışıklık,FP,3852,Yatış süresi (gün),ortalama,5.178089,
+Karışıklık,FP,3852,Yatış süresi (gün),medyan,4.000000,
+Karışıklık,FP,3852,İlaç (adet),ortalama,17.876168,
+Karışıklık,FP,3852,İlaç (adet),medyan,17.000000,
+Karışıklık,FP,3852,Yaş grubu,[0-10) (%),0.000000,0.000000
+Karışıklık,FP,3852,Yaş grubu,[10-20) (%),0.363448,14.000000
+Karışıklık,FP,3852,Yaş grubu,[20-30) (%),1.427830,55.000000
+Karışıklık,FP,3852,Yaş grubu,[30-40) (%),3.530633,136.000000
+Karışıklık,FP,3852,Yaş grubu,[40-50) (%),7.606438,293.000000
+Karışıklık,FP,3852,Yaş grubu,[50-60) (%),15.186916,585.000000
+Karışıklık,FP,3852,Yaş grubu,[60-70) (%),20.223261,779.000000
+Karışıklık,FP,3852,Yaş grubu,[70-80) (%),28.920042,1114.000000
+Karışıklık,FP,3852,Yaş grubu,[80-90) (%),20.430945,787.000000
+Karışıklık,FP,3852,Yaş grubu,[90-100) (%),2.310488,89.000000
+Karışıklık,FP,3852,HbA1c sonuç kategorisi,>7 (%),2.907580,112.000000
+Karışıklık,FP,3852,HbA1c sonuç kategorisi,>8 (%),6.100727,235.000000
+Karışıklık,FP,3852,HbA1c sonuç kategorisi,None (%),86.812046,3344.000000
+Karışıklık,FP,3852,HbA1c sonuç kategorisi,Norm (%),4.179647,161.000000
+Karışıklık,FP,3852,İlaç değişimi,Ch (%),51.609553,1988.000000
+Karışıklık,FP,3852,İlaç değişimi,No (%),48.390447,1864.000000
+Karışıklık,TN,13678,Önceki yatış (adet),ortalama,0.171663,
+Karışıklık,TN,13678,Önceki yatış (adet),medyan,0.000000,
+Karışıklık,TN,13678,Önceki yatış (adet),en az bir (%),16.522883,
+Karışıklık,TN,13678,Önceki acil ziyaret (adet),ortalama,0.092996,
+Karışıklık,TN,13678,Önceki acil ziyaret (adet),medyan,0.000000,
+Karışıklık,TN,13678,Önceki acil ziyaret (adet),en az bir (%),6.850417,
+Karışıklık,TN,13678,Yatış süresi (gün),ortalama,4.067846,
+Karışıklık,TN,13678,Yatış süresi (gün),medyan,3.000000,
+Karışıklık,TN,13678,İlaç (adet),ortalama,15.346323,
+Karışıklık,TN,13678,İlaç (adet),medyan,14.000000,
+Karışıklık,TN,13678,Yaş grubu,[0-10) (%),0.219330,30.000000
+Karışıklık,TN,13678,Yaş grubu,[10-20) (%),0.965053,132.000000
+Karışıklık,TN,13678,Yaş grubu,[20-30) (%),1.623044,222.000000
+Karışıklık,TN,13678,Yaş grubu,[30-40) (%),3.969879,543.000000
+Karışıklık,TN,13678,Yaş grubu,[40-50) (%),10.162304,1390.000000
+Karışıklık,TN,13678,Yaş grubu,[50-60) (%),18.211727,2491.000000
+Karışıklık,TN,13678,Yaş grubu,[60-70) (%),22.554467,3085.000000
+Karışıklık,TN,13678,Yaş grubu,[70-80) (%),24.360287,3332.000000
+Karışıklık,TN,13678,Yaş grubu,[80-90) (%),15.572452,2130.000000
+Karışıklık,TN,13678,Yaş grubu,[90-100) (%),2.361456,323.000000
+Karışıklık,TN,13678,HbA1c sonuç kategorisi,>7 (%),3.999123,547.000000
+Karışıklık,TN,13678,HbA1c sonuç kategorisi,>8 (%),9.124141,1248.000000
+Karışıklık,TN,13678,HbA1c sonuç kategorisi,None (%),81.481211,11145.000000
+Karışıklık,TN,13678,HbA1c sonuç kategorisi,Norm (%),5.395526,738.000000
+Karışıklık,TN,13678,İlaç değişimi,Ch (%),44.692206,6113.000000
+Karışıklık,TN,13678,İlaç değişimi,No (%),55.307794,7565.000000
+Karışıklık,TP,1024,Önceki yatış (adet),ortalama,2.483398,
+Karışıklık,TP,1024,Önceki yatış (adet),medyan,2.000000,
+Karışıklık,TP,1024,Önceki yatış (adet),en az bir (%),81.933594,
+Karışıklık,TP,1024,Önceki acil ziyaret (adet),ortalama,0.714844,
+Karışıklık,TP,1024,Önceki acil ziyaret (adet),medyan,0.000000,
+Karışıklık,TP,1024,Önceki acil ziyaret (adet),en az bir (%),28.027344,
+Karışıklık,TP,1024,Yatış süresi (gün),ortalama,5.159180,
+Karışıklık,TP,1024,Yatış süresi (gün),medyan,4.000000,
+Karışıklık,TP,1024,İlaç (adet),ortalama,18.056641,
+Karışıklık,TP,1024,İlaç (adet),medyan,17.000000,
+Karışıklık,TP,1024,Yaş grubu,[0-10) (%),0.000000,0.000000
+Karışıklık,TP,1024,Yaş grubu,[10-20) (%),0.195312,2.000000
+Karışıklık,TP,1024,Yaş grubu,[20-30) (%),4.101562,42.000000
+Karışıklık,TP,1024,Yaş grubu,[30-40) (%),5.273438,54.000000
+Karışıklık,TP,1024,Yaş grubu,[40-50) (%),7.714844,79.000000
+Karışıklık,TP,1024,Yaş grubu,[50-60) (%),15.234375,156.000000
+Karışıklık,TP,1024,Yaş grubu,[60-70) (%),22.070312,226.000000
+Karışıklık,TP,1024,Yaş grubu,[70-80) (%),25.878906,265.000000
+Karışıklık,TP,1024,Yaş grubu,[80-90) (%),17.773438,182.000000
+Karışıklık,TP,1024,Yaş grubu,[90-100) (%),1.757812,18.000000
+Karışıklık,TP,1024,HbA1c sonuç kategorisi,>7 (%),2.734375,28.000000
+Karışıklık,TP,1024,HbA1c sonuç kategorisi,>8 (%),6.933594,71.000000
+Karışıklık,TP,1024,HbA1c sonuç kategorisi,None (%),87.109375,892.000000
+Karışıklık,TP,1024,HbA1c sonuç kategorisi,Norm (%),3.222656,33.000000
+Karışıklık,TP,1024,İlaç değişimi,Ch (%),53.515625,548.000000
+Karışıklık,TP,1024,İlaç değişimi,No (%),46.484375,476.000000
+Doğruluk,Doğru,14702,Önceki yatış (adet),ortalama,0.332676,
+Doğruluk,Doğru,14702,Önceki yatış (adet),medyan,0.000000,
+Doğruluk,Doğru,14702,Önceki yatış (adet),en az bir (%),21.078765,
+Doğruluk,Doğru,14702,Önceki acil ziyaret (adet),ortalama,0.136308,
+Doğruluk,Doğru,14702,Önceki acil ziyaret (adet),medyan,0.000000,
+Doğruluk,Doğru,14702,Önceki acil ziyaret (adet),en az bir (%),8.325398,
+Doğruluk,Doğru,14702,Yatış süresi (gün),ortalama,4.143858,
+Doğruluk,Doğru,14702,Yatış süresi (gün),medyan,3.000000,
+Doğruluk,Doğru,14702,İlaç (adet),ortalama,15.535097,
+Doğruluk,Doğru,14702,İlaç (adet),medyan,14.000000,
+Doğruluk,Doğru,14702,Yaş grubu,[0-10) (%),0.204054,30.000000
+Doğruluk,Doğru,14702,Yaş grubu,[10-20) (%),0.911441,134.000000
+Doğruluk,Doğru,14702,Yaş grubu,[20-30) (%),1.795674,264.000000
+Doğruluk,Doğru,14702,Yaş grubu,[30-40) (%),4.060672,597.000000
+Doğruluk,Doğru,14702,Yaş grubu,[40-50) (%),9.991838,1469.000000
+Doğruluk,Doğru,14702,Yaş grubu,[50-60) (%),18.004353,2647.000000
+Doğruluk,Doğru,14702,Yaş grubu,[60-70) (%),22.520745,3311.000000
+Doğruluk,Doğru,14702,Yaş grubu,[70-80) (%),24.466059,3597.000000
+Doğruluk,Doğru,14702,Yaş grubu,[80-90) (%),15.725752,2312.000000
+Doğruluk,Doğru,14702,Yaş grubu,[90-100) (%),2.319412,341.000000
+Doğruluk,Doğru,14702,HbA1c sonuç kategorisi,>7 (%),3.911033,575.000000
+Doğruluk,Doğru,14702,HbA1c sonuç kategorisi,>8 (%),8.971568,1319.000000
+Doğruluk,Doğru,14702,HbA1c sonuç kategorisi,None (%),81.873215,12037.000000
+Doğruluk,Doğru,14702,HbA1c sonuç kategorisi,Norm (%),5.244184,771.000000
+Doğruluk,Doğru,14702,İlaç değişimi,Ch (%),45.306761,6661.000000
+Doğruluk,Doğru,14702,İlaç değişimi,No (%),54.693239,8041.000000
+Doğruluk,Yanlış,5016,Önceki yatış (adet),ortalama,1.505183,
+Doğruluk,Yanlış,5016,Önceki yatış (adet),medyan,1.000000,
+Doğruluk,Yanlış,5016,Önceki yatış (adet),en az bir (%),67.204944,
+Doğruluk,Yanlış,5016,Önceki acil ziyaret (adet),ortalama,0.403309,
+Doğruluk,Yanlış,5016,Önceki acil ziyaret (adet),medyan,0.000000,
+Doğruluk,Yanlış,5016,Önceki acil ziyaret (adet),en az bir (%),20.235247,
+Doğruluk,Yanlış,5016,Yatış süresi (gün),ortalama,5.039474,
+Doğruluk,Yanlış,5016,Yatış süresi (gün),medyan,4.000000,
+Doğruluk,Yanlış,5016,İlaç (adet),ortalama,17.435008,
+Doğruluk,Yanlış,5016,İlaç (adet),medyan,16.000000,
+Doğruluk,Yanlış,5016,Yaş grubu,[0-10) (%),0.000000,0.000000
+Doğruluk,Yanlış,5016,Yaş grubu,[10-20) (%),0.378788,19.000000
+Doğruluk,Yanlış,5016,Yaş grubu,[20-30) (%),1.355662,68.000000
+Doğruluk,Yanlış,5016,Yaş grubu,[30-40) (%),3.688198,185.000000
+Doğruluk,Yanlış,5016,Yaş grubu,[40-50) (%),7.974482,400.000000
+Doğruluk,Yanlış,5016,Yaş grubu,[50-60) (%),14.692982,737.000000
+Doğruluk,Yanlış,5016,Yaş grubu,[60-70) (%),20.733652,1040.000000
+Doğruluk,Yanlış,5016,Yaş grubu,[70-80) (%),28.468900,1428.000000
+Doğruluk,Yanlış,5016,Yaş grubu,[80-90) (%),20.354864,1021.000000
+Doğruluk,Yanlış,5016,Yaş grubu,[90-100) (%),2.352472,118.000000
+Doğruluk,Yanlış,5016,HbA1c sonuç kategorisi,>7 (%),3.229665,162.000000
+Doğruluk,Yanlış,5016,HbA1c sonuç kategorisi,>8 (%),6.718501,337.000000
+Doğruluk,Yanlış,5016,HbA1c sonuç kategorisi,None (%),85.406699,4284.000000
+Doğruluk,Yanlış,5016,HbA1c sonuç kategorisi,Norm (%),4.645136,233.000000
+Doğruluk,Yanlış,5016,İlaç değişimi,Ch (%),50.677831,2542.000000
+Doğruluk,Yanlış,5016,İlaç değişimi,No (%),49.322169,2474.000000

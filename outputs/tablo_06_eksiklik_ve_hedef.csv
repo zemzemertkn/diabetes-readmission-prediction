@@ -1,0 +1,27 @@
+﻿değişken,durum,belirteç,n,pozitif_n,pozitif_%
+race,açık eksik,var,1740,154,8.850575
+race,açık eksik,yok,77885,8972,11.519548
+gender,bilinmeyen kod,var,3,0,0.000000
+gender,bilinmeyen kod,yok,79622,9126,11.461656
+weight,açık eksik,var,77162,8843,11.460304
+weight,açık eksik,yok,2463,283,11.490053
+admission_type_id,bilinmeyen kod,var,8129,890,10.948456
+admission_type_id,bilinmeyen kod,yok,71496,8236,11.519526
+discharge_disposition_id,bilinmeyen kod,var,3731,434,11.632270
+discharge_disposition_id,bilinmeyen kod,yok,75894,8692,11.452816
+admission_source_id,bilinmeyen kod,var,5516,597,10.823060
+admission_source_id,bilinmeyen kod,yok,74109,8529,11.508724
+payer_code,açık eksik,var,31525,3688,11.698652
+payer_code,açık eksik,yok,48100,5438,11.305613
+medical_specialty,açık eksik,var,39028,4653,11.922210
+medical_specialty,açık eksik,yok,40597,4473,11.018056
+diag_1,açık eksik,var,14,5,35.714286
+diag_1,açık eksik,yok,79611,9121,11.456959
+diag_2,açık eksik,var,291,21,7.216495
+diag_2,açık eksik,yok,79334,9105,11.476794
+diag_3,açık eksik,var,1138,76,6.678383
+diag_3,açık eksik,yok,78487,9050,11.530572
+max_glu_serum,test yapılmadı,var,75451,8594,11.390174
+max_glu_serum,test yapılmadı,yok,4174,532,12.745568
+A1Cresult,test yapılmadı,var,66188,7809,11.798211
+A1Cresult,test yapılmadı,yok,13437,1317,9.801295

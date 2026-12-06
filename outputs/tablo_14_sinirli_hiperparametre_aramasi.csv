@@ -1,0 +1,5 @@
+﻿model,parametreler,AP_ortalama,AP_std,eğitim_s_ortalama,skorlama_s_ortalama,başlangıç,seçildi,seçilen_OOF_eşiği,eşik_kuralı,OOF_F1_0.5,OOF_F1_alternatif
+LightGBM,"{'n_estimators': 160, 'num_leaves': 15}",0.2345699214855789,0.01453622515186715,4.259750175476074,0.6267162799835205,False,True,0.1371614046895121,>=,0.01558778956484087,0.2880562860753441
+LightGBM,"{'n_estimators': 160, 'num_leaves': 31}",0.2337767079170633,0.01329432382700645,4.357589054107666,0.6446980476379395,False,False,,,,
+LightGBM,"{'n_estimators': 100, 'num_leaves': 31}",0.2331828409016984,0.01318562953761713,4.239581060409546,0.6373959064483643,False,False,,,,
+LightGBM,"{'n_estimators': 100, 'num_leaves': 15}",0.2329033411922205,0.01403309313178,4.07378134727478,0.6223018169403076,True,False,,,,

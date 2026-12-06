@@ -1,0 +1,7 @@
+﻿birinci,ikinci,Cramér V,tablo_satır,tablo_sütun,beklenen_<5_%
+insulin,change,0.637227,4,2,0.000000
+insulin,diabetesMed,0.580410,4,2,0.000000
+admission_type_id,admission_source_id,0.411756,8,16,54.687500
+age,discharge_disposition_id,0.126180,10,21,44.285714
+A1Cresult,max_glu_serum,0.043384,4,4,0.000000
+gender,diabetesMed,0.015329,3,2,33.333333

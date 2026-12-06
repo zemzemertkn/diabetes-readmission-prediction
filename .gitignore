@@ -1,0 +1,52 @@
+# Local environments and caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Raw/local data and generated working files
+data/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+~$*
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local
+*.ini
+*.cfg
+*.secrets
+*credentials*
+*secret*
+*token*
+*api_key*
+*access_key*
+
+# Academic delivery and personal documents
+project_notes.md
+*.pdf
+*.docx
+*_BYM447.ipynb
+*OgrenciNo*AdSoyad*.ipynb
+*OgrenciNo*AdSoyad*.pdf
+*OgrenciNo*AdSoyad*.docx
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
